@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+.work-sans {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+/* shared style */
+.display-flex {
+  display: flex;
+}
+.background-light {
+  background-color: rgba(255, 144, 14, 0.1);
+}
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+.light-orange {
+  background-color: rgba(255, 144, 14, 0.1);
+}
+.primary-btn {
+  background-color: #ff900e;
+  color: white;
+  padding: 20px 25px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+}
+.darkOne {
+  color: #131313;
+}
+.darkTwo {
+  color: #424242;
+}
+.darkThree {
+  color: #727272;
+}
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+/* header */
+nav {
+  justify-content: space-between;
+  align-items: center;
+}
+nav h3 {
+  font-weight: bold;
+  font-size: 2.8rem;
+}
+.nav-menu {
+  margin-left: 25px;
+  font-size: 1.2rem;
+  color: #424242;
+  font-weight: 500;
+}
+/* banner */
+.banner {
+  text-align: center;
+  margin-top: 116px;
+}
+.banner-title{
+font-size: 3rem;
+font-weight: bold;
+}
+.banner-des{
+  font-size: 1rem;
+}
+.banner-img{
+  width: 100%;
+  margin-top: 30px;
+}
+/* responsive media query */
+@media screen and (max-width:576px) {
+  nav, ul{
+    flex-direction: column;
+  }
+}
